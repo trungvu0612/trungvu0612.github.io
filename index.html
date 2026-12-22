@@ -152,33 +152,84 @@
             </g></g></g>
           </svg>
         </div>
-        <article class="tile job reveal c-sun">
+        <!-- Hành trình một chuyến xe vào kho: rê chuột hoặc focus một chặng thì thẻ tính năng tương ứng sáng lên (script.js mục 13) -->
+        <article class="tile trip reveal">
+          <p class="tag">Hành trình một chuyến xe vào kho</p>
+          <h3>Các chặng mà phần mềm mình làm chạm tới</h3>
+          <div class="road">
+            <ol class="legs" aria-label="Các chặng của một chuyến xe vào kho">
+              <li tabindex="0" data-k="app"><b>1</b><h4>Hẹn giờ và check-in</h4><p>Đặt lịch giờ làm hàng, check-in trực tuyến, theo dõi xe theo vùng địa lý.</p></li>
+              <li tabindex="0" data-k="ekyc"><b>2</b><h4>Xác thực danh tính</h4><p>Quét CCCD và khuôn mặt, có luồng duyệt thủ công khi nhận diện không qua.</p></li>
+              <li tabindex="0" data-k="app"><b>3</b><h4>Chỉ định cửa làm hàng</h4><p>Thông báo đẩy tới tài xế và mở thẳng màn hình chuyến.</p></li>
+              <li tabindex="0" data-k="app"><b>4</b><h4>Làm hàng</h4><p>Quản lý chuyến xe, phiếu nhập/xuất kho.</p></li>
+              <li tabindex="0" data-k="esign"><b>5</b><h4>Ký xác nhận giao nhận</h4><p>Ký ngay trên điện thoại khi nhận đủ hàng.</p></li>
+            </ol>
+            <span class="rig" aria-hidden="true"><svg viewBox="0 0 54 26" focusable="false"><rect x="0" y="2" width="32" height="16" rx="1.5" fill="#ff5d73" stroke="#1b1430" stroke-width="1.2"/><path d="M5 2V18M10 2V18M15 2V18M20 2V18M25 2V18" stroke="#1b1430" stroke-opacity=".22"/><rect x="0" y="18" width="50" height="3" fill="#1b1430"/><path d="M35 6h9l6 8v7H35z" fill="#5b37e6" stroke="#1b1430" stroke-width="1.2"/><path d="M38 8.5h5l3.5 5H38z" fill="#cdeeff"/><circle cx="9" cy="23" r="3" fill="#1b1430"/><circle cx="23" cy="23" r="3" fill="#1b1430"/><circle cx="42" cy="23" r="3" fill="#1b1430"/></svg></span>
+          </div>
+        </article>
+        <article class="tile job reveal c-sun" data-k="app">
           <span class="plate" aria-hidden="true">40HC</span>
           <span class="pill sun">Full stack · làm nhóm</span>
           <h3>Ứng dụng di động làm việc với kho</h3>
-          <p>Check-in, quản lý chuyến xe, phiếu nhập/xuất kho, thông báo đẩy, đa ngôn ngữ. Mình viết nhiều màn hình và luồng nghiệp vụ, viết API backend và gắn các module eKYC, ký điện tử vào app.</p>
+          <p>Ứng dụng cho tài xế, đại diện giao nhận và điều độ làm việc với kho: check-in, quản lý chuyến xe, phiếu nhập/xuất kho, thông báo đẩy.</p>
+          <p class="lab">Việc mình làm</p>
+          <ul class="did">
+            <li>Phát triển nhiều màn hình và luồng nghiệp vụ: chuyến xe, phiếu kho nhập/xuất, thông báo, đa ngôn ngữ.</li>
+            <li>Viết API backend phục vụ ứng dụng di động ngay từ đợt đầu.</li>
+            <li>Gắn các module lớn vào app: xác thực eKYC, ký điện tử, nhận thông báo chỉ định cửa và mở thẳng màn hình chuyến.</li>
+          </ul>
           <ul class="stack" aria-label="Công nghệ">
-            <li>Flutter</li><li>Bloc/Cubit</li><li>FCM</li><li>SignalR</li><li>.NET gRPC</li>
+            <li>Flutter</li><li>Bloc/Cubit</li><li>Dio</li><li>Hive</li><li>FCM</li><li>SignalR</li><li>ML Kit</li><li>.NET gRPC</li>
           </ul>
         </article>
-        <article class="tile job reveal c-coral">
+        <article class="tile job reveal c-coral" data-k="ekyc">
           <span class="plate" aria-hidden="true">20GP</span>
           <span class="pill coral">Toàn bộ FE · khoảng 50% BE</span>
           <h3>Xác thực danh tính eKYC trên di động</h3>
-          <p>Xác minh bằng CCCD và khuôn mặt ngay trên app, có luồng xác minh thủ công khi nhận diện không qua. Mình làm toàn bộ giao diện (quét CCCD, chụp khuôn mặt nhiều góc) và khoảng một nửa backend; lõi nhận diện do đồng nghiệp làm.</p>
+          <p>Xác minh tài xế, người giao nhận bằng CCCD và khuôn mặt ngay trên app, để chỉ người đã xác minh mới dùng các chức năng quan trọng. Lõi nhận diện do đồng nghiệp làm.</p>
+          <p class="lab">Việc mình làm</p>
+          <ul class="did">
+            <li>Toàn bộ giao diện: quét CCCD (đọc chữ, đọc mã QR), chụp khuôn mặt nhiều góc với khung oval hướng dẫn, thông báo lỗi, đa ngôn ngữ, màn hình chính sách bảo mật.</li>
+            <li>Khoảng một nửa backend: nhận ảnh, gọi dịch vụ so khớp và lưu khuôn mặt, ghi nhận số lần xác thực sai, phân loại tài khoản bắt buộc xác thực.</li>
+            <li>Luồng xác minh thủ công: tài xế gửi yêu cầu, hệ thống gửi email cho người duyệt, xử lý trường hợp thiếu cấu hình hoặc thiếu email.</li>
+            <li>Nâng cấp thư viện nhận diện và chỉnh lại cách tạo ảnh đầu vào sau khi nâng.</li>
+          </ul>
           <ul class="stack" aria-label="Công nghệ">
-            <li>Flutter</li><li>Google ML Kit</li><li>.NET gRPC</li>
+            <li>Flutter</li><li>Google ML Kit</li><li>Camera</li><li>.NET gRPC</li>
           </ul>
         </article>
-        <article class="tile job reveal c-mint">
+        <article class="tile job reveal c-mint" data-k="esign">
           <span class="plate" aria-hidden="true">20GP</span>
           <span class="pill mint">Full stack · làm nhóm</span>
           <h3>Ký điện tử xác nhận giao nhận</h3>
-          <p>Người giao nhận ký xác nhận ngay trên điện thoại thay cho giấy. Mình làm luồng ký trên app, API lưu và lấy chữ ký, kiểm tra chữ ký hợp lệ, màn hình quản lý có phân quyền.</p>
+          <p>Người giao nhận ký xác nhận ngay trên điện thoại thay cho giấy.</p>
+          <p class="lab">Việc mình làm</p>
+          <ul class="did">
+            <li>Thiết kế giao diện và luồng ký trên app: vẽ chữ ký, lưu, ký lại.</li>
+            <li>Viết API lưu và lấy chữ ký ở backend; màn hình quản lý chữ ký có phân quyền (người dùng thường chỉ được xem).</li>
+            <li>Chặn chữ ký quá ngắn, kiểm tra kích thước nét ký theo độ phân giải màn hình; về sau nới cho chữ ký nhỏ hơn.</li>
+            <li>Sửa lỗi ký xong hệ thống không ghi nhận, lỗi tải sai người ký; nối chữ ký vào bước xác nhận giao nhận.</li>
+          </ul>
           <ul class="stack" aria-label="Công nghệ">
-            <li>Flutter</li><li>.NET gRPC</li><li>SQL Server</li>
+            <li>Flutter</li><li>Bloc/Cubit</li><li>.NET gRPC</li><li>SQL Server</li>
           </ul>
         </article>
+      </div>
+
+      <h3 class="sub">Các mảng khác đã tham gia</h3>
+      <ul class="more">
+        <li class="tile mini reveal"><b>01</b><p>Chỉ định cửa làm hàng và thông báo chuyến cho tài xế (backend và mobile).</p></li>
+        <li class="tile mini reveal"><b>02</b><p>Đặt lịch hẹn giờ làm hàng, check-in trực tuyến, theo dõi xe theo vùng địa lý (geofence).</p></li>
+        <li class="tile mini reveal"><b>03</b><p>Chatbot chăm sóc khách hàng (bản thử nghiệm).</p></li>
+        <li class="tile mini reveal"><b>04</b><p>Khai báo và nhập tờ khai cho kho xuất.</p></li>
+        <li class="tile mini reveal"><b>05</b><p>Thỏa thuận dịch vụ điện tử.</p></li>
+        <li class="tile mini reveal"><b>06</b><p>Đồng bộ dữ liệu container với hệ thống điều hành cảng theo lô.</p></li>
+      </ul>
+      <div class="plat reveal">
+        <p class="lab">Nền tảng</p>
+        <ul class="stack" aria-label="Việc về nền tảng">
+          <li>Khắc phục rò rỉ bộ nhớ bằng pool kênh gRPC</li><li>Nâng cấp backend lên .NET 8</li>
+        </ul>
       </div>
     </section>
 

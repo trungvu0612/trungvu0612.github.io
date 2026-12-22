@@ -263,4 +263,15 @@
   window.addEventListener("resize", place);
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(place); // font tải xong thì độ rộng link đổi
   onScroll();
+
+  // 13. Hành trình: rê chuột hoặc focus một chặng thì thẻ tính năng tương ứng sáng lên
+  const jobs = $$(".job[data-k]");
+  $$(".legs li").forEach((li) => {
+    const on = () => jobs.forEach((j) => j.classList.toggle("lit", j.dataset.k === li.dataset.k));
+    const off = () => jobs.forEach((j) => j.classList.remove("lit"));
+    li.addEventListener("mouseenter", on);
+    li.addEventListener("mouseleave", off);
+    li.addEventListener("focus", on);
+    li.addEventListener("blur", off);
+  });
 })();
