@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor / IDE
+.idea/
+.vscode/
+*.swp
+*~
+
+# Công cụ / build (web là file tĩnh, không cần build)
+node_modules/
+dist/
+.env
+.env.*
+*.log
+
+# Sao lưu cục bộ
+*.bak
+*.orig
