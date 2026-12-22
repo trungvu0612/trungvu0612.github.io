@@ -92,16 +92,94 @@
 
     <section class="wrap block">
       <h2>Kinh nghiệm thực tế</h2>
-      <article class="tile xp reveal">
-        <p class="tag">Logistics cảng biển</p>
-        <h3>Phần mềm quản lý kho hàng lẻ CFS</h3>
-        <p>Tham gia dự án phần mềm quản lý kho hàng lẻ (CFS, Container Freight Station), một mắt xích trong chuỗi logistics cảng biển.</p>
-        <ol class="flow" aria-label="Vị trí của kho CFS trong chuỗi logistics">
-          <li>Cảng biển</li>
-          <li class="on">Kho CFS</li>
-          <li>Chủ hàng</li>
-        </ol>
-      </article>
+      <div class="xpgrid">
+        <article class="tile xp reveal">
+          <p class="tag">Software Engineer · từ 11/2023 · Logistics cảng biển</p>
+          <h3>Phần mềm cho kho hàng lẻ CFS</h3>
+          <p>Làm trong nhóm phát triển phần mềm cho kho hàng lẻ (CFS, Container Freight Station), một mắt xích trong chuỗi logistics cảng biển: ứng dụng di động cho tài xế, đại diện giao nhận và điều độ, cùng backend phía sau.</p>
+          <ol class="flow" aria-label="Vị trí của kho CFS trong chuỗi logistics">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2.2"/><path d="M12 7.2V20M7 11h10M5 13c0 4 3 7 7 7s7-3 7-7"/></svg>Cảng biển</li>
+            <li class="on"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10l9-6 9 6v10H3zM8 20v-6h8v6"/></svg>Kho CFS</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4-9-4zM3 7v10l9 4 9-4V7M12 11v10"/></svg>Chủ hàng</li>
+          </ol>
+        </article>
+        <!-- Cảnh cảng biển trang trí: tàu container, cần cẩu hạ container, kho CFS, xe đầu kéo -->
+        <div class="tile port reveal" aria-hidden="true">
+          <p class="live"><i></i>Đang làm hàng</p>
+          <svg viewBox="0 0 480 360" preserveAspectRatio="xMidYMid meet" focusable="false">
+            <defs>
+              <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#140e2a"/><stop offset=".42" stop-color="#1f1745"/><stop offset=".545" stop-color="#4a35b8"/><stop offset=".62" stop-color="#2a1f66"/><stop offset="1" stop-color="#161033"/>
+              </linearGradient>
+              <pattern id="ribs" width="5" height="10" patternUnits="userSpaceOnUse"><path d="M1 0V10" stroke="#000" stroke-opacity=".2" stroke-width="1.6"/></pattern>
+              <clipPath id="quay"><rect x="272" y="180" width="1000" height="140"/></clipPath>
+            </defs>
+            <rect x="-800" y="-600" width="2080" height="1560" fill="url(#sky)"/>
+            <circle cx="402" cy="62" r="34" fill="#ffe9a8" opacity=".1"/><circle cx="402" cy="62" r="18" fill="#ffe9a8"/>
+            <g fill="#fff">
+              <circle class="tw" cx="40" cy="40" r="1.6"/><circle class="tw" cx="96" cy="78" r="1.3" style="--d:.6s"/><circle class="tw" cx="150" cy="34" r="1.6" style="--d:1.2s"/><circle class="tw" cx="210" cy="92" r="1.2" style="--d:.3s"/>
+              <circle class="tw" cx="268" cy="46" r="1.5" style="--d:.9s"/><circle class="tw" cx="346" cy="108" r="1.2" style="--d:1.5s"/><circle class="tw" cx="448" cy="122" r="1.4" style="--d:.2s"/><circle class="tw" cx="20" cy="124" r="1.3" style="--d:1.1s"/>
+            </g>
+            <g class="ship">
+              <path d="M40 226H270L246 262H66Z" fill="#33286e"/>
+              <path d="M62 252H250L246 262H66Z" fill="#ff5d73"/>
+              <g stroke="#1b1430" stroke-width="1.2">
+                <rect x="52" y="208" width="36" height="18" fill="#ffb224"/><rect x="88" y="208" width="36" height="18" fill="#7fd4ff"/><rect x="124" y="208" width="36" height="18" fill="#5ce0c6"/><rect x="160" y="208" width="36" height="18" fill="#ff5d73"/><rect x="196" y="208" width="36" height="18" fill="#8b7cf6"/>
+                <rect x="70" y="190" width="36" height="18" fill="#ff5d73"/><rect x="106" y="190" width="36" height="18" fill="#ffb224"/><rect x="142" y="190" width="36" height="18" fill="#7fd4ff"/><rect x="178" y="190" width="36" height="18" fill="#5ce0c6"/>
+                <rect x="88" y="172" width="36" height="18" fill="#5ce0c6"/><rect x="124" y="172" width="36" height="18" fill="#ffb224"/>
+              </g>
+              <rect x="52" y="208" width="180" height="18" fill="url(#ribs)"/><rect x="70" y="190" width="144" height="18" fill="url(#ribs)"/><rect x="88" y="172" width="72" height="18" fill="url(#ribs)"/>
+              <rect x="240" y="182" width="26" height="44" rx="2" fill="#f3f3fa"/><rect x="244" y="188" width="18" height="6" fill="#ffb224"/><rect x="244" y="200" width="18" height="6" fill="#ffb224" opacity=".7"/><rect x="252" y="170" width="8" height="12" fill="#ff5d73"/>
+            </g>
+            <path class="wave far" d="M-480 250q30-9 60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0V960H-480Z" fill="#35288a" opacity=".92"/>
+            <path class="wave near" d="M-480 270q30-8 60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0V960H-480Z" fill="#1c1450"/>
+            <rect x="272" y="242" width="1000" height="720" fill="#251a55"/><rect x="272" y="242" width="1000" height="3" fill="#7b6cf0" opacity=".55"/><rect x="266" y="242" width="8" height="720" fill="#35296f"/>
+            <rect x="272" y="264" width="1000" height="24" fill="#150f2b"/><path d="M272 276H1272" stroke="#ffb224" stroke-width="2" stroke-dasharray="12 9" opacity=".8"/>
+            <rect x="356" y="190" width="108" height="52" fill="#e9e6ff"/><path d="M350 192H470L462 180H358Z" fill="#ff5d73"/>
+            <rect x="380" y="196" width="60" height="18" rx="4" fill="#1b1430"/><text class="sgn" x="410" y="210" text-anchor="middle" fill="#ffb224">CFS</text>
+            <g fill="#5b37e6"><rect x="364" y="218" width="26" height="24"/><rect x="397" y="218" width="26" height="24"/><rect x="430" y="218" width="26" height="24"/></g>
+            <path d="M364 224H390M364 230H390M364 236H390M397 224H423M397 230H423M397 236H423M430 224H456M430 230H456M430 236H456" stroke="#fff" stroke-opacity=".35"/>
+            <path d="M292 242L302 64M332 242L322 64M294 200L330 170M330 200L294 170M297 150L327 125M327 150L297 125M304 50L314 26L324 50M314 26L124 60" fill="none" stroke="#9c90e8" stroke-width="2.2"/>
+            <rect x="298" y="50" width="30" height="16" rx="3" fill="#ff5d73"/><rect x="120" y="60" width="222" height="6" rx="2" fill="#ff5d73"/><rect x="188" y="66" width="16" height="6" fill="#ffb224"/>
+            <circle class="blink" cx="314" cy="23" r="3" fill="#ff5d73"/>
+            <rect class="cable" x="195" y="72" width="1.4" height="30" fill="#cfc8ff"/>
+            <g class="hook"><rect x="178" y="98" width="36" height="4" fill="#9c90e8"/><rect x="178" y="102" width="36" height="18" fill="#ffb224" stroke="#1b1430" stroke-width="1.2"/><rect x="178" y="102" width="36" height="18" fill="url(#ribs)"/></g>
+            <g clip-path="url(#quay)"><g transform="translate(0 244)"><g class="truck" transform="translate(330 0)">
+              <path d="M84 26L134 18V40L84 32Z" fill="#ffe9a8" opacity=".16"/>
+              <rect x="0" y="6" width="52" height="22" fill="#ff5d73" stroke="#1b1430" stroke-width="1.2"/><rect x="0" y="6" width="52" height="22" fill="url(#ribs)"/>
+              <rect x="0" y="28" width="86" height="5" fill="#0e0a1f"/><path d="M56 12H73L84 23V33H56Z" fill="#f3f3fa"/><path d="M60 15H71L78 23H60Z" fill="#7fd4ff"/>
+              <g fill="#0e0a1f" stroke="#9c90e8" stroke-width="1.4"><circle cx="14" cy="36" r="5"/><circle cx="40" cy="36" r="5"/><circle cx="70" cy="36" r="5"/></g>
+            </g></g></g>
+          </svg>
+        </div>
+        <article class="tile job reveal c-sun">
+          <span class="plate" aria-hidden="true">40HC</span>
+          <span class="pill sun">Full stack · làm nhóm</span>
+          <h3>Ứng dụng di động làm việc với kho</h3>
+          <p>Check-in, quản lý chuyến xe, phiếu nhập/xuất kho, thông báo đẩy, đa ngôn ngữ. Mình viết nhiều màn hình và luồng nghiệp vụ, viết API backend và gắn các module eKYC, ký điện tử vào app.</p>
+          <ul class="stack" aria-label="Công nghệ">
+            <li>Flutter</li><li>Bloc/Cubit</li><li>FCM</li><li>SignalR</li><li>.NET gRPC</li>
+          </ul>
+        </article>
+        <article class="tile job reveal c-coral">
+          <span class="plate" aria-hidden="true">20GP</span>
+          <span class="pill coral">Toàn bộ FE · khoảng 50% BE</span>
+          <h3>Xác thực danh tính eKYC trên di động</h3>
+          <p>Xác minh bằng CCCD và khuôn mặt ngay trên app, có luồng xác minh thủ công khi nhận diện không qua. Mình làm toàn bộ giao diện (quét CCCD, chụp khuôn mặt nhiều góc) và khoảng một nửa backend; lõi nhận diện do đồng nghiệp làm.</p>
+          <ul class="stack" aria-label="Công nghệ">
+            <li>Flutter</li><li>Google ML Kit</li><li>.NET gRPC</li>
+          </ul>
+        </article>
+        <article class="tile job reveal c-mint">
+          <span class="plate" aria-hidden="true">20GP</span>
+          <span class="pill mint">Full stack · làm nhóm</span>
+          <h3>Ký điện tử xác nhận giao nhận</h3>
+          <p>Người giao nhận ký xác nhận ngay trên điện thoại thay cho giấy. Mình làm luồng ký trên app, API lưu và lấy chữ ký, kiểm tra chữ ký hợp lệ, màn hình quản lý có phân quyền.</p>
+          <ul class="stack" aria-label="Công nghệ">
+            <li>Flutter</li><li>.NET gRPC</li><li>SQL Server</li>
+          </ul>
+        </article>
+      </div>
     </section>
 
     <section class="wrap block" id="du-an">
